@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import ctaImg from "../../assets/images/ctaImg.jpg";
+import ctaImg from "../../assets/images/cta.jpg";
 
 function CTA() {
   return (

@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
-import dressImg from "../../assets/images/dressImg.jpg";
-import accessoriesImg from "../../assets/images/accessoriesImg.jpg";
-import footwearImg from "../../assets/images/footwearImg.jpg";
+import dressImg from "../../assets/images/dress.jpg";
+import accessoriesImg from "../../assets/images/accessories.jpg";
+import footwearImg from "../../assets/images/footwear.jpg";
 
 const items = [
   {
